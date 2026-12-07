@@ -12,9 +12,9 @@
 
     <properties>
         <test.excludedGroups>integration</test.excludedGroups>
-        <guava.version>33.7.2-android</guava.version>
-        <jackson3.version>3.2.3</jackson3.version>
-        <jackson.version>2.22.3</jackson.version>
+        <guava.version>33.8.0-android</guava.version>
+        <jackson3.version>3.3.0</jackson3.version>
+        <jackson.version>2.23.0</jackson.version>
     </properties>
 
     <dependencyManagement>
@@ -90,19 +90,19 @@
         <dependency>
             <groupId>io.smallrye.stork</groupId>
             <artifactId>stork-core</artifactId>
-            <version>3.0.3</version>
+            <version>3.0.4</version>
             <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>io.smallrye.stork</groupId>
             <artifactId>stork-service-discovery-kubernetes</artifactId>
-            <version>3.0.3</version>
+            <version>3.0.4</version>
             <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>io.smallrye.config</groupId>
             <artifactId>smallrye-config</artifactId>
-            <version>4.0.0</version>
+            <version>4.3.0</version>
             <optional>true</optional>
         </dependency>
 
