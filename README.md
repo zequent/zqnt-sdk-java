@@ -207,6 +207,16 @@ uses TLS, verifying the service's certificate against the installation's CA
 `https://` key-set URL is verified the same way; without the switch the channels are plaintext as
 before. The edge credential keeps authenticating the adapter — no client certificate is involved.
 
+The platform's commands reach the adapter over TLS as well once the adapter has its own certificate
+from the installation's CA: `com.zqnt.sdk.edge.tls.InternalTlsServer.fromEnv()` is on with
+`ZQNT_INTERNAL_TLS=true` and `ZQNT_INTERNAL_TLS_CERT` (key in `ZQNT_INTERNAL_TLS_KEY`, default
+`tls.key` next to the certificate). Serve the gRPC API with `serverCredentials()` on `port()`
+(`ZQNT_INTERNAL_TLS_PORT`, default `8443`): only callers presenting a certificate from the CA, the
+core services, get through. Register `advertisedEndpoint(configured)`, which is
+`grpcs://<host>:<TLS port>`; the platform dials it over mutual TLS. The plaintext port stays open
+unless `ZQNT_INTERNAL_TLS_REQUIRE=true` (`servesPlaintext()`). A certificate, key or CA that cannot
+be read stops the adapter and names the variable.
+
 `EdgeAuthConfig.fromEnv()` reads all of them. Attached to a local Edge Node the inbound check is off for Unix socket peers only
 (see [Attaching to a local Edge Node](#attaching-to-a-local-edge-node)).
 
