@@ -9,7 +9,6 @@ Status `review` marks file-level copyleft (ship unmodified, publish changes to i
 | `com.fasterxml.jackson.core:jackson-annotations` | Apache-2.0 | allow |
 | `com.fasterxml.jackson.core:jackson-core` | Apache-2.0 | allow |
 | `com.fasterxml.jackson.core:jackson-databind` | Apache-2.0 | allow |
-| `com.fasterxml.jackson.dataformat:jackson-dataformat-yaml` | Apache-2.0 | allow |
 | `com.fasterxml.jackson.datatype:jackson-datatype-jdk8` | Apache-2.0 | allow |
 | `com.fasterxml.jackson.datatype:jackson-datatype-jsr310` | Apache-2.0 | allow |
 | `com.google.android:annotations` | Apache-2.0 | allow |
@@ -121,6 +120,6 @@ Status `review` marks file-level copyleft (ship unmodified, publish changes to i
 | `org.projectlombok:lombok` | MIT | allow |
 | `org.slf4j:slf4j-api` | MIT | allow |
 | `org.snakeyaml:snakeyaml-engine` | Apache-2.0 | allow |
-| `org.yaml:snakeyaml` | Apache-2.0 | allow |
 | `tools.jackson.core:jackson-core` | Apache-2.0 | allow |
 | `tools.jackson.core:jackson-databind` | Apache-2.0 | allow |
+| `tools.jackson.dataformat:jackson-dataformat-yaml` | Apache-2.0 | allow |
